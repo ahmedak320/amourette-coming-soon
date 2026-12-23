@@ -22,16 +22,16 @@
 :root{--bg:#e7d8ca;--ink:#4a2e22;--soft:#5e4033;--tan:#8a5a3c;--rule:#7a5442}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--bg);background:linear-gradient(#e6d6c8,#e8d9cc 40%,#e6d5c6 75%,#eadacc);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;min-height:100vh;min-height:100dvh;display:flex;-webkit-font-smoothing:antialiased}
+body{font-variant-numeric:lining-nums;background:var(--bg);background:linear-gradient(#e6d6c8,#e8d9cc 40%,#e6d5c6 75%,#eadacc);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;min-height:100vh;min-height:100dvh;display:flex;-webkit-font-smoothing:antialiased}
 main{width:100%;max-width:640px;margin:auto;padding:clamp(40px,7vh,80px) 24px clamp(32px,5vh,56px);text-align:center}
 .brand{margin:0;font-weight:500;font-size:clamp(52px,12vw,84px);line-height:1;letter-spacing:-.025em;color:var(--ink)}
 .place{margin:.7em 0 0;font:500 clamp(11px,2.6vw,14px)/1 "Jost",sans-serif;letter-spacing:.32em;color:var(--soft)}
 .rule{display:block;width:56px;height:1.5px;background:var(--rule);margin:clamp(22px,4vh,34px) auto;border:0}
-.kicker{margin:0;font:500 clamp(12px,2.8vw,15px)/1.4 "Cormorant Garamond",serif;letter-spacing:.3em;color:var(--ink)}
+.kicker{margin:0;font:500 clamp(12px,2.8vw,15px)/1.4 "Cormorant Garamond",serif;letter-spacing:.3em;color:var(--ink);font-variant-numeric:lining-nums}
 h1{margin:clamp(22px,4vh,34px) 0 0;font-weight:400;font-size:clamp(38px,8.6vw,62px);line-height:1.08;letter-spacing:.01em;text-transform:uppercase;color:var(--ink)}
 h1 em{text-transform:none;font-style:italic;color:var(--tan);letter-spacing:0}
 .sub{margin:.55em 0 0;font-style:italic;font-size:clamp(21px,4.6vw,30px);color:var(--ink)}
-.env{display:block;margin:clamp(22px,4vh,40px) auto 0;width:min(100%,560px);height:auto;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 78%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 78%,transparent 100%);transition:transform .5s ease}
+.env{display:block;margin:clamp(22px,4vh,40px) auto 0;width:min(100%,560px,58vh);height:auto;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 78%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 78%,transparent 100%);transition:transform .5s ease}
 .seal-link:hover .env{transform:translateY(-3px) scale(1.01)}
 .seal-link{display:block;color:inherit;text-decoration:none}
 .cta{margin:clamp(16px,3vh,28px) 0 0;font-weight:500;font-size:clamp(13px,3vw,17px);letter-spacing:.28em;text-transform:uppercase;color:var(--ink)}
@@ -42,6 +42,7 @@ h1 em{text-transform:none;font-style:italic;color:var(--tan);letter-spacing:0}
 .contact svg{width:18px;height:18px;flex:none}
 footer{margin-top:clamp(18px,3vh,28px);font:400 12px/1.6 "Jost",sans-serif;letter-spacing:.08em;color:var(--soft)}
 :focus-visible{outline:2px solid var(--tan);outline-offset:4px;border-radius:2px}
+@media (min-width:700px) and (max-height:1000px){main{padding-top:4vh;padding-bottom:3vh}.brand{font-size:min(84px,8.5vh)}h1{font-size:min(62px,6.2vh)}.sub{font-size:min(30px,3.2vh)}.rule{margin:2.6vh auto}h1{margin-top:2.6vh}.env{margin-top:2.4vh}.cta{margin-top:1.6vh}}
 @media (prefers-reduced-motion:reduce){.env{transition:none}}
 </style>
 </head>
